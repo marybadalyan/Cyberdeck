@@ -1,0 +1,10 @@
+- Add music effects 
+- wire the music downoading system 
+- assemble 
+    - start with replacing the display 
+    - test, fix
+    - wire ui to display 
+    - make a wiring for sd card 
+    - test
+- start with iterating through the playlist 
+- remove the screen sim wire 

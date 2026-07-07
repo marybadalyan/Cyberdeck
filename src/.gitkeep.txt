@@ -1,3 +1,0 @@
-/* Intentionally empty. PlatformIO needs this src/ dir to exist as the anchor
-   for the build_src_filter "+<../...>" paths used by every env (Music, Home,
-   Game). Actual sources live under mp3/, UI/, and "lemon dame/". */
