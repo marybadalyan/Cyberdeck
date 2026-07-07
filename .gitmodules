@@ -1,0 +1,3 @@
+[submodule "mp3"]
+	path = mp3
+	url = https://github.com/marybadalyan/ESP32_Music_Player.git
